@@ -1,0 +1,1 @@
+Work the make.fun bounty u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0: build entry 2 as a total reset of entry 1 (a completely different one-sentence review of adulthood, different experience and joke), judge brief first from RULES.txt, 3 candidates through the pairwise gate against the live top 10 with the TokenRouter second judge, and commit it in a fresh repo.
