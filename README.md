@@ -1,8 +1,8 @@
 # Adulthood, Reviewed in One Sentence — Entry 2
 
-[![make.fun](https://make.fun/badge/competition/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)](https://make.fun/competitions/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
-[![make.fun entry](https://make.fun/badge/entry/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)](https://make.fun/competitions/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
-[![make.fun prize](https://make.fun/badge/prize/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)](https://make.fun/competitions/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
+[![make.fun · u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
+[![rank](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/sanushi69/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0-2/rank.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
+[![reward](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/sanushi69/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0-2/reward.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
 
 Entry 2 for the make.fun bounty [Adulthood, Reviewed in One Sentence](https://make.fun/competitions/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0) — a total reset of entry 1: a completely different one-sentence product review of being an adult.
 
